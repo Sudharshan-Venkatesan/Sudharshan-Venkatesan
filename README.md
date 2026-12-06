@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Hi, I'm Sudharshan Venkatesan 👋
+Electronics and Computer Technology postgraduate from Dublin City University, based in Ireland.
+About me
+🎓 Masters in Electronics and Computer Technology, DCU
+📍 Ireland
+💼 Working part-time at Tesco Ireland
